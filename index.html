@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AADHYA GLAMOUR STUDIO | Jyoti Rathod</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="images/logo.jpg" class="logo" alt="AADHYA GLAMOUR LOGO">
+        <h1 class="brand">AADHYA GLAMOUR STUDIO</h1>
+    </div>
+    <div class="owner-badge">
+        <span class="dot"></span>
+        JYOTI AKSHAY RATHOD
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero section">
+    <img src="images/logo.jpg" class="hero-logo" alt="Jyoti Rathod">
+    <h2>Professional Bridal Makeup Artist 💄</h2>
+    <p>Enhancing Beauty, Creating Confidence ✨</p>
+
+    <a href="https://wa.me/918758393295" class="btn whatsapp">WhatsApp</a>
+    <a href="#" class="btn insta">Instagram</a>
+    <a href="#" class="btn youtube">YouTube</a>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+<h2>About Me</h2>
+<div class="content">
+I am Jyoti Rathod, a certified makeup artist specializing in bridal and glam makeup.  
+I focus on enhancing natural beauty with modern techniques to give every client a flawless look.  
+
+With a passion for creativity and attention to detail, I ensure each look is unique, elegant, and long-lasting.  
+My goal is to make every bride feel confident, radiant, and beautiful on her special day.
+</div>
+</section>
+
+<!-- SERVICES -->
+<section class="section">
+<h2>Our Services</h2>
+
+<div class="services">
+    <div class="card">
+        <h3>👰 Bridal Makeup</h3>
+        <p>
+        HD & Airbrush bridal look with long-lasting finish.  
+        Designed to stay flawless throughout the entire wedding ceremony and photography.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>💃 Party Makeup</h3>
+        <p>
+        Perfect glam for weddings, receptions, and special events.  
+        Enhancing your features with trendy and elegant styles.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>💍 Engagement</h3>
+        <p>
+        Elegant and modern engagement styling.  
+        Soft glam or bold look based on your personality and outfit.
+        </p>
+    </div>
+</div>
+
+<div class="content">
+We use premium quality products and latest makeup techniques to ensure long-lasting, skin-friendly, and camera-ready results.
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+<h2>My Work</h2>
+
+<div class="gallery">
+    <div><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" alt="Bridal Makeup"></div>
+    <div><img src="https://images.unsplash.com/photo-1519741497674-611481863552" alt="Party Makeup"></div>
+    <div><img src="https://images.unsplash.com/photo-1500840216050-6ffa99d75160" alt="Engagement Makeup"></div>
+    <div><img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="HD Makeup"></div>
+</div>
+
+<a href="work.html" class="work-btn">View Full Work →</a>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section">
+<h2>Why Choose Us?</h2>
+<div class="content">
+✔ Premium Products<br>
+✔ Long-lasting Makeup<br>
+✔ Professional Experience<br>
+✔ Client Satisfaction
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+<h2>Contact</h2>
+<div class="content">
+📍 Surat, Gujarat<br>
+📞 +91 8758393295<br>
+📸 Instagram: @aadhya_glamour_studio
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 AADHYA GLAMOUR STUDIO
+</footer>
+
+<!-- SCROLL ANIMATION SCRIPT -->
+<script>
+const sections = document.querySelectorAll('.section');
+
+function revealSections(){
+    sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if(sectionTop < window.innerHeight - 100){
+            section.classList.add('show');
+        }
+    });
+}
+
+window.addEventListener('scroll', revealSections);
+window.addEventListener('load', revealSections);
+</script>
+
+</body>
+</html>
